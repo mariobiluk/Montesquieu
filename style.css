@@ -1,0 +1,207 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    line-height: 1.6;
+    background-color: #fffdf6;
+    color: #333;
+    padding-top: 120px; /* espaço para o menu fixo */
+}
+
+/* HEADER e NAV */
+header {
+    background-color: #222;
+    color: #f0f0f0;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    padding: 10px 15px;
+}
+
+header h1 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    overflow-x: auto;
+    padding-bottom: 5px;
+}
+
+nav ul li {
+    margin-right: 15px;
+    white-space: nowrap;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #f0f0f0;
+    font-size: 0.9rem;
+    padding: 6px 10px;
+    border-radius: 5px;
+}
+
+nav ul li a:hover {
+    background-color: #444;
+}
+
+/* MAIN CONTENT */
+main {
+    padding: 20px;
+}
+
+.editorial h2 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    color: #2c3e50;
+}
+
+.editorial p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+/* TIMELINE */
+.timeline {
+    margin-top: 30px;
+}
+
+.timeline h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: #34495e;
+}
+
+.timeline ul {
+    list-style: none;
+    border-left: 3px solid #34495e;
+    padding-left: 20px;
+    margin-left: 10px;
+}
+
+.timeline li {
+    margin-bottom: 15px;
+    position: relative;
+    padding-left: 10px;
+}
+
+.timeline li::before {
+    content: "";
+    width: 12px;
+    height: 12px;
+    background-color: #34495e;
+    border-radius: 50%;
+    position: absolute;
+    left: -8px;
+    top: 4px;
+}
+
+.timeline .year {
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+/* MEDIA QUERIES PARA DESKTOP */
+@media (min-width: 768px) {
+    body {
+        padding-top: 140px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav ul li {
+        margin: 5px 10px;
+    }
+
+    .editorial h2 {
+        font-size: 2rem;
+    }
+
+    .timeline h3 {
+        font-size: 1.8rem;
+    }
+
+    main {
+        max-width: 900px;
+        margin: auto;
+    }
+}
+
+/* ESTILO PARA A PÁGINA MONTESQUIEU */
+.montesquieu h2 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    color: #d35400;
+}
+
+.montesquieu p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+.infografico {
+    margin-top: 30px;
+}
+
+.infografico h3 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: #e67e22;
+}
+
+.infografico .timeline {
+    list-style: none;
+    border-left: 3px solid #d35400;
+    padding-left: 20px;
+    margin-left: 10px;
+}
+
+.infografico .timeline li {
+    margin-bottom: 15px;
+    position: relative;
+    padding-left: 10px;
+}
+
+.infografico .timeline li::before {
+    content: "";
+    width: 12px;
+    height: 12px;
+    background-color: #d35400;
+    border-radius: 50%;
+    position: absolute;
+    left: -8px;
+    top: 4px;
+}
+
+.infografico .year {
+    font-weight: bold;
+    color: #c0392b;
+}
+
+/* RESPONSIVO */
+@media (min-width: 768px) {
+    .montesquieu h2 {
+        font-size: 2rem;
+    }
+
+    .infografico h3 {
+        font-size: 1.8rem;
+    }
+
+    main {
+        max-width: 900px;
+        margin: auto;
+    }
+}
