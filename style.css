@@ -1,4 +1,3 @@
-/* Reset básico */
 * {
     margin: 0;
     padding: 0;
@@ -7,201 +6,147 @@
 
 body {
     font-family: 'Segoe UI', sans-serif;
-    line-height: 1.6;
-    background-color: #fffdf6;
+    line-height: 1.5;
+    background-color: #fafafa;
     color: #333;
-    padding-top: 120px; /* espaço para o menu fixo */
+    padding-top: 100px; 
 }
 
-/* HEADER e NAV */
 header {
     background-color: #222;
-    color: #f0f0f0;
+    color: #fff;
     position: fixed;
     top: 0;
     width: 100%;
     z-index: 1000;
-    padding: 10px 15px;
+    padding: 10px;
+    text-align: center;
 }
 
 header h1 {
-    font-size: 1.5rem;
-    margin-bottom: 10px;
-    text-align: center;
+    font-size: 1.4rem;
+    margin-bottom: 8px;
 }
 
 nav ul {
     list-style: none;
     display: flex;
     overflow-x: auto;
-    padding-bottom: 5px;
+    justify-content: center;
 }
 
 nav ul li {
-    margin-right: 15px;
-    white-space: nowrap;
+    margin: 0 8px;
 }
 
 nav ul li a {
     text-decoration: none;
-    color: #f0f0f0;
+    color: #fff;
     font-size: 0.9rem;
-    padding: 6px 10px;
-    border-radius: 5px;
+    padding: 5px 8px;
+    border-radius: 4px;
 }
 
 nav ul li a:hover {
     background-color: #444;
 }
 
-/* MAIN CONTENT */
 main {
     padding: 20px;
+    max-width: 800px;
+    margin: auto;
 }
 
-.editorial h2 {
-    font-size: 1.8rem;
-    margin-bottom: 15px;
+.banner-montesquieu {
+    width: 100%;
+    max-height: 250px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.banner-montesquieu img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+section h2, section h3 {
+    margin-bottom: 10px;
     color: #2c3e50;
 }
 
-.editorial p {
+section p {
     margin-bottom: 15px;
     text-align: justify;
 }
 
-/* TIMELINE */
 .timeline {
-    margin-top: 30px;
-}
-
-.timeline h3 {
-    font-size: 1.5rem;
-    margin-bottom: 15px;
-    color: #34495e;
-}
-
-.timeline ul {
-    list-style: none;
-    border-left: 3px solid #34495e;
-    padding-left: 20px;
-    margin-left: 10px;
+    border-left: 3px solid #2c3e50;
+    padding-left: 15px;
+    margin: 20px 0;
 }
 
 .timeline li {
-    margin-bottom: 15px;
+    margin-bottom: 12px;
     position: relative;
-    padding-left: 10px;
+    padding-left: 8px;
 }
 
 .timeline li::before {
     content: "";
-    width: 12px;
-    height: 12px;
-    background-color: #34495e;
+    width: 10px;
+    height: 10px;
+    background-color: #2c3e50;
     border-radius: 50%;
     position: absolute;
-    left: -8px;
-    top: 4px;
+    left: -7px;
+    top: 5px;
 }
 
-.timeline .year {
+.timeline .ano {
     font-weight: bold;
-    color: #2c3e50;
 }
 
-/* MEDIA QUERIES PARA DESKTOP */
-@media (min-width: 768px) {
-    body {
-        padding-top: 140px;
-    }
-
-    nav ul {
-        flex-wrap: wrap;
-        justify-content: center;
-    }
-
-    nav ul li {
-        margin: 5px 10px;
-    }
-
-    .editorial h2 {
-        font-size: 2rem;
-    }
-
-    .timeline h3 {
-        font-size: 1.8rem;
-    }
-
-    main {
-        max-width: 900px;
-        margin: auto;
-    }
+.mapas-comparativos {
+    margin: 25px 0;
 }
 
-/* ESTILO PARA A PÁGINA MONTESQUIEU */
-.montesquieu h2 {
-    font-size: 1.8rem;
-    margin-bottom: 15px;
-    color: #d35400;
+.mapas-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
 }
 
-.montesquieu p {
-    margin-bottom: 15px;
-    text-align: justify;
+.mapa-wrapper {
+    flex: 1;
+    min-width: 250px;
+    max-width: 500px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background: #fff;
+    overflow: hidden;
 }
 
-.infografico {
-    margin-top: 30px;
+.mapa-wrapper h4 {
+    background: #2980b9;
+    color: #fff;
+    padding: 8px;
+    text-align: center;
+    font-size: 1rem;
 }
 
-.infografico h3 {
-    font-size: 1.5rem;
-    margin-bottom: 20px;
-    color: #e67e22;
+.mapa-wrapper iframe,
+.mapa-wrapper img {
+    width: 100%;
+    height: 250px;
+    border: none;
+    display: block;
+    transition: 0.2s;
+
 }
-
-.infografico .timeline {
-    list-style: none;
-    border-left: 3px solid #d35400;
-    padding-left: 20px;
-    margin-left: 10px;
-}
-
-.infografico .timeline li {
-    margin-bottom: 15px;
-    position: relative;
-    padding-left: 10px;
-}
-
-.infografico .timeline li::before {
-    content: "";
-    width: 12px;
-    height: 12px;
-    background-color: #d35400;
-    border-radius: 50%;
-    position: absolute;
-    left: -8px;
-    top: 4px;
-}
-
-.infografico .year {
-    font-weight: bold;
-    color: #c0392b;
-}
-
-/* RESPONSIVO */
-@media (min-width: 768px) {
-    .montesquieu h2 {
-        font-size: 2rem;
-    }
-
-    .infografico h3 {
-        font-size: 1.8rem;
-    }
-
-    main {
-        max-width: 900px;
-        margin: auto;
+@media (max-width: 600px) {
+    .mapa-wrapper {
+        min-width: 100%;
     }
 }
