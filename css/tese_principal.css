@@ -1,0 +1,287 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Configurações gerais para 390x844 */
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f5f7fa;
+    width: 390px;
+    min-height: 844px;
+    padding: 12px;
+    margin: 0 auto;
+    overflow-x: hidden;
+}
+
+/* Cabeçalho */
+header {
+    background: linear-gradient(to right, #2c3e50, #4a6580);
+    color: white;
+    padding: 16px;
+    border-radius: 10px;
+    margin-bottom: 18px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+header h1 {
+    font-size: 20px;
+    margin-bottom: 12px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+}
+
+nav {
+    background: linear-gradient(to right, #2c3e50, #4a6580);
+    color: #fff;
+    padding: 10px;
+  }
+  
+  /* Esconde o checkbox */
+  #menu-toggle { display: none; }
+  
+  /* Ícone hambúrguer */
+  .menu-icon {
+    display: block;
+    width: 30px;
+    height: 25px;
+    position: relative;
+    cursor: pointer;
+  }
+  .menu-icon span {
+    display: block;
+    height: 4px;
+    width: 100%;
+    background: #fff;
+    margin: 5px 0;
+    transition: 0.4s;
+  }
+  
+  /* Painel do menu (contêiner) */
+  .menu-panel {
+    display: none;
+    flex-direction: column;
+    background: linear-gradient(to right, #2c3e50, #4a6580);
+    margin-top: 10px;
+  }
+  
+  /* Lista */
+  .menu-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .menu-list li { border-top: 1px solid #555; }
+  .menu-list a {
+    display: block;
+    color: #fff;
+    text-decoration: none;
+    padding: 10px;
+  }
+  .menu-list a:hover { background: #555; }
+  
+  /* Toggle: mostra painel quando marcado */
+  #menu-toggle:checked ~ .menu-panel {
+    display: flex;
+  }
+  
+  /* Animação do ícone virando X */
+  #menu-toggle:checked + label .line1 {
+    transform: rotate(45deg) translate(5px, 5px);
+  }
+  #menu-toggle:checked + label .line2 { opacity: 0; }
+  #menu-toggle:checked + label .line3 {
+    transform: rotate(-45deg) translate(6px, -6px);
+  }
+  
+
+/* Conteúdo principal */
+.conteudo-espirito-leis {
+    background-color: white;
+    padding: 16px;
+    border-radius: 10px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+.conteudo-espirito-leis h2 {
+    color: #2c3e50;
+    margin-bottom: 14px;
+    text-align: center;
+    font-size: 19px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #3498db;
+}
+
+.conteudo-espirito-leis h3 {
+    color: #2c3e50;
+    margin: 18px 0 12px 0;
+    font-size: 17px;
+    padding-left: 8px;
+    border-left: 4px solid #3498db;
+}
+
+/* Imagem do livro */
+.imagem-livro {
+    text-align: center;
+    margin: 16px 0;
+}
+
+.imagem-livro img {
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    border: 2px solid #2c3e50;
+}
+
+.legenda {
+    font-size: 12px;
+    color: #666;
+    margin-top: 6px;
+    font-style: italic;
+}
+
+/* Texto geral */
+.conteudo-espirito-leis p {
+    margin-bottom: 14px;
+    text-align: justify;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.conteudo-espirito-leis strong {
+    color: #2980b9;
+    font-weight: bold;
+}
+
+.conteudo-espirito-leis em {
+    font-style: italic;
+    color: #e74c3c;
+}
+
+/* Container dos três poderes */
+.container-poderes {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin: 16px 0;
+}
+
+.poder {
+    background: linear-gradient(to bottom, #f8f9fa, #e9ecef);
+    padding: 14px;
+    border-radius: 8px;
+    border-left: 4px solid #3498db;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.poder h4 {
+    color: #2c3e50;
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+.poder p {
+    margin-bottom: 0;
+    font-size: 14px;
+}
+
+/* Lista de formas de governo */
+.lista-governo {
+    list-style: none;
+    margin: 16px 0;
+}
+
+.lista-governo li {
+    padding: 12px;
+    margin-bottom: 10px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    border-left: 3px solid #3498db;
+}
+
+.lista-governo strong {
+    color: #2c3e50;
+}
+
+/* Influências */
+.influencias {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 16px 0;
+}
+
+.influencia {
+    background: linear-gradient(to right, #e8f4fd, #ffffff);
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #b8d4f0;
+}
+
+.influencia h4 {
+    color: #2c3e50;
+    margin-bottom: 6px;
+    font-size: 15px;
+}
+
+.influencia p {
+    margin-bottom: 0;
+    font-size: 14px;
+}
+
+/* Citação */
+.citacao {
+    background-color: #f9f9f9;
+    padding: 16px;
+    border-radius: 8px;
+    margin: 18px 0;
+    border-left: 4px solid #e74c3c;
+    font-style: italic;
+}
+
+.citacao p {
+    font-size: 16px;
+    color: #2c3e50;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.citacao span {
+    display: block;
+    text-align: right;
+    color: #666;
+    font-size: 14px;
+}
+
+/* Efeitos de hover para elementos interativos */
+nav li:hover {
+    background-color: #2980b9;
+    cursor: pointer;
+}
+
+.poder:hover, .influencia:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    transition: all 0.3s ease;
+}
+
+/* Barra de rolagem personalizada */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #3498db;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #2980b9;
+}

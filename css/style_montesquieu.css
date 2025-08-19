@@ -1,0 +1,275 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Configurações gerais para 390x844 */
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f5f7fa;
+    width: 390px;
+    min-height: 844px;
+    padding: 12px;
+    margin: 0 auto;
+    overflow-x: hidden;
+}
+
+/* Cabeçalho */
+header {
+    background: linear-gradient(to right, #2c3e50, #4a6580);
+    color: white;
+    padding: 16px;
+    border-radius: 10px;
+    margin-bottom: 18px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+header h1 {
+    font-size: 20px;
+    margin-bottom: 12px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+}
+
+nav {
+    background: linear-gradient(to right, #2c3e50, #4a6580);
+    color: #fff;
+    padding: 10px;
+  }
+  
+  /* Esconde o checkbox */
+  #menu-toggle { display: none; }
+  
+  /* Ícone hambúrguer */
+  .menu-icon {
+    display: block;
+    width: 30px;
+    height: 25px;
+    position: relative;
+    cursor: pointer;
+  }
+  .menu-icon span {
+    display: block;
+    height: 4px;
+    width: 100%;
+    background: #fff;
+    margin: 5px 0;
+    transition: 0.4s;
+  }
+  
+  /* Painel do menu (contêiner) */
+  .menu-panel {
+    display: none;
+    flex-direction: column;
+    background: linear-gradient(to right, #2c3e50, #4a6580);
+    margin-top: 10px;
+  }
+  
+  /* Lista */
+  .menu-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .menu-list li { border-top: 1px solid #555; }
+  .menu-list a {
+    display: block;
+    color: #fff;
+    text-decoration: none;
+    padding: 10px;
+  }
+  .menu-list a:hover { background: #555; }
+  
+  /* Toggle: mostra painel quando marcado */
+  #menu-toggle:checked ~ .menu-panel {
+    display: flex;
+  }
+  
+  /* Animação do ícone virando X */
+  #menu-toggle:checked + label .line1 {
+    transform: rotate(45deg) translate(5px, 5px);
+  }
+  #menu-toggle:checked + label .line2 { opacity: 0; }
+  #menu-toggle:checked + label .line3 {
+    transform: rotate(-45deg) translate(6px, -6px);
+  }
+  
+
+
+/* Linha do tempo */
+.vida-montesquieu {
+    background-color: white;
+    padding: 16px;
+    border-radius: 10px;
+    margin-bottom: 18px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+.vida-montesquieu h3 {
+    color: #2c3e50;
+    margin-bottom: 14px;
+    text-align: center;
+    font-size: 18px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #3498db;
+}
+
+.linha-tempo {
+    list-style: none;
+}
+
+.linha-tempo li {
+    padding: 14px 0;
+    border-bottom: 2px solid #eee;
+    margin-bottom: 14px;
+}
+
+.linha-tempo li:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.ano {
+    display: inline-block;
+    font-weight: bold;
+    color: #e74c3c;
+    background-color: #ffece8;
+    padding: 6px 12px;
+    border-radius: 20px;
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+.evento {
+    font-size: 15px;
+    margin-bottom: 12px;
+    color: #2c3e50;
+    font-weight: 500;
+}
+
+/* Mapas */
+.mapas h3 {
+    font-size: 16px;
+    color: #2c3e50;
+    margin: 12px 0 10px 0;
+    text-align: center;
+}
+
+.mapas-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.mapa {
+    background: #f8f9fa;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.mapa h4 {
+    font-size: 14px;
+    color: #2c3e50;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.mapa iframe, .mapa img {
+    width: 100%;
+    height: 150px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* Imagens */
+.imagem-parlamento, .imagem-cartas, 
+.imagem-academia, .imagem-espirito-leis, 
+.imagem-morte {
+    background: #f8f9fa;
+    padding: 10px;
+    border-radius: 8px;
+    margin-top: 10px;
+    border: 1px solid #ddd;
+}
+
+.imagem-parlamento h4, .imagem-cartas h4, 
+.imagem-academia h4, .imagem-espirito-leis h4, 
+.imagem-morte h4 {
+    font-size: 14px;
+    color: #2c3e50;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.imagem-parlamento img, .imagem-cartas img, 
+.imagem-academia img, .imagem-espirito-leis img, 
+.imagem-morte img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* Biografia */
+.biografia {
+    background-color: white;
+    padding: 16px;
+    border-radius: 10px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+.biografia h2 {
+    color: #2c3e50;
+    margin-bottom: 14px;
+    text-align: center;
+    font-size: 19px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #3498db;
+}
+
+.biografia p {
+    margin-bottom: 14px;
+    text-align: justify;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.biografia em {
+    font-style: italic;
+    color: #2980b9;
+}
+
+/* Efeitos de hover para elementos interativos */
+nav li:hover {
+    background-color: #2980b9;
+    cursor: pointer;
+}
+
+.mapa:hover, .imagem-parlamento:hover, 
+.imagem-cartas:hover, .imagem-academia:hover, 
+.imagem-espirito-leis:hover, .imagem-morte:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    transition: all 0.3s ease;
+}
+
+/* Barra de rolagem personalizada */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #3498db;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #2980b9;
+}

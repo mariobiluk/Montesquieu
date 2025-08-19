@@ -3,14 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style_index.css">
     <title>Luzes da Razão - Editorial</title>
-    <link rel="stylesheet" href="./style.css">
 </head>
 <body>
     <header>
         <h1>JORNAL LUZES DA RAZÃO</h1>
+
         <nav>
-            <ul>
+            <!-- Checkbox escondido -->
+            <input type="checkbox" id="menu-toggle" />
+          
+            <!-- Ícone hambúrguer -->
+            <label for="menu-toggle" class="menu-icon" aria-label="Abrir menu">
+              <span class="line1"></span>
+              <span class="line2"></span>
+              <span class="line3"></span>
+            </label>
+          
+            <!-- Itens do menu -->
+            <div class="menu-panel">
+              <ul class="menu-list">
                 <li><a href="index.html">Editorial</a></li>
                 <li><a href="montesquieu.html">Montesquieu</a></li>
                 <li><a href="tese_principal.html">O Espírito das Leis</a></li>
@@ -22,15 +35,35 @@
                 <li><a href="glossario.html">Glossário</a></li>
                 <li><a href="quiz.html">Quiz Final</a></li>
                 <li><a href="conclusao.html">Conclusão</a></li>
-            </ul>
-        </nav>
+              </ul>
+            </div>
+          </nav>
+          
+
+        
     </header>
 
     <main>
-        <a href="montesquieu.html" class="banner-montesquieu">
-            <img src="./img/Montesquieu-1.jpg" alt="Montesquieu - Clique para saber mais">
-        </a>
-        <section class="editorial">
+        <div class="banner-montesquieu">
+            <a href="montesquieu.html">
+                <img src="./img/Montesquieu-1.jpg" alt="Montesquieu">
+            </a>
+        </div>
+
+        <div class="linha-tempo">
+            <h3>Linha do Tempo do Iluminismo</h3>
+            <ul>
+                <li><span class="ano">1687</span> - Newton publica os "Princípios Matemáticos da Filosofia Natural"</li>
+                <li><span class="ano">1715</span> - Morte de Luís XIV, abrindo espaço para mudanças políticas</li>
+                <li><span class="ano">1721</span> - Montesquieu publica "Cartas Persas"</li>
+                <li><span class="ano">1748</span> - Publicação de "O Espírito das Leis"</li>
+                <li><span class="ano">1751</span> - Início da publicação da "Enciclopédia" por Diderot e d'Alembert</li>
+                <li><span class="ano">1776</span> - Independência dos EUA, influenciada por ideias iluministas</li>
+                <li><span class="ano">1789</span> - Revolução Francesa: auge da aplicação dos ideais iluministas</li>
+            </ul>
+        </div>
+
+        <div class="editorial">
             <h2>Editorial: A Era das Luzes</h2>
             <p>Bem-vindo à primeira edição da revista digital <strong>Luzes da Razão</strong>, um mergulho nas ideias, valores e personagens que iluminaram o pensamento moderno. Nesta edição, exploramos o Iluminismo, um movimento filosófico e cultural que revolucionou a Europa no século XVIII e moldou os fundamentos das sociedades democráticas contemporâneas.</p>
 
@@ -39,20 +72,7 @@
             <p>Mais do que um período histórico, o Iluminismo representa uma atitude crítica diante da ignorância, da opressão e do absolutismo. É por isso que ainda importa: em tempos de fake news, autoritarismo e intolerância, lembrar o valor da razão e da liberdade é mais urgente do que nunca.</p>
 
             <p>Nesta página, apresentamos uma linha do tempo com os principais marcos do Iluminismo europeu. Esperamos que esta leitura inspire reflexões e diálogos.</p>
-        </section>
-
-        <section class="timeline">
-            <h3>Linha do Tempo do Iluminismo</h3>
-            <ul>
-                <li><span class="ano">1687</span> - Newton publica os "Princípios Matemáticos da Filosofia Natural"</li>
-                <li><span class="ano">1715</span> - Morte de Luís XIV, abrindo espaço para mudanças políticas</li>
-                <li><span class="ano">1721</span> - Montesquieu publica "Cartas Persas"</li>
-                <li><span class="ano">1748</span> - Publicação de "O Espírito das Leis"</li>
-                <li><span class="ano">1751</span> - Início da publicação da "Enciclopédia" por Diderot e d’Alembert</li>
-                <li><span class="ano">1776</span> - Independência dos EUA, influenciada por ideias iluministas</li>
-                <li><span class="ano">1789</span> - Revolução Francesa: auge da aplicação dos ideais iluministas</li>
-            </ul>
-        </section>
+        </div>
     </main>
 </body>
 </html>

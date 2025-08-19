@@ -1,0 +1,207 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f5f7fa;
+    width: 390px;
+    min-height: 844px;
+    padding: 12px;
+    margin: 0 auto;
+    overflow-x: hidden;
+}
+
+header {
+    background: linear-gradient(to right, #2c3e50, #4a6580);
+    color: white;
+    padding: 16px;
+    border-radius: 10px;
+    margin-bottom: 18px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+header h1 {
+    font-size: 20px;
+    margin-bottom: 12px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+}
+
+nav {
+    background: linear-gradient(to right, #2c3e50, #4a6580);
+    color: #fff;
+    padding: 10px;
+  }
+  
+  /* Esconde o checkbox */
+  #menu-toggle { display: none; }
+  
+  /* Ícone hambúrguer */
+  .menu-icon {
+    display: block;
+    width: 30px;
+    height: 25px;
+    position: relative;
+    cursor: pointer;
+  }
+  .menu-icon span {
+    display: block;
+    height: 4px;
+    width: 100%;
+    background: #fff;
+    margin: 5px 0;
+    transition: 0.4s;
+  }
+  
+  /* Painel do menu (contêiner) */
+  .menu-panel {
+    display: none;
+    flex-direction: column;
+    background: linear-gradient(to right, #2c3e50, #4a6580);
+    margin-top: 10px;
+  }
+  
+  /* Lista */
+  .menu-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .menu-list li { border-top: 1px solid #555; }
+  .menu-list a {
+    display: block;
+    color: #fff;
+    text-decoration: none;
+    padding: 10px;
+  }
+  .menu-list a:hover { background: #555; }
+  
+  /* Toggle: mostra painel quando marcado */
+  #menu-toggle:checked ~ .menu-panel {
+    display: flex;
+  }
+  
+  /* Animação do ícone virando X */
+  #menu-toggle:checked + label .line1 {
+    transform: rotate(45deg) translate(5px, 5px);
+  }
+  #menu-toggle:checked + label .line2 { opacity: 0; }
+  #menu-toggle:checked + label .line3 {
+    transform: rotate(-45deg) translate(6px, -6px);
+  }
+  
+
+
+.banner-montesquieu {
+    margin: 16px 0;
+    text-align: center;
+}
+
+.banner-montesquieu img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    border: 3px solid #2c3e50;
+}
+
+.linha-tempo {
+    background-color: white;
+    padding: 16px;
+    border-radius: 10px;
+    margin-bottom: 18px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+.linha-tempo h3 {
+    color: #2c3e50;
+    margin-bottom: 14px;
+    text-align: center;
+    font-size: 18px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #3498db;
+}
+
+.linha-tempo ul {
+    list-style: none;
+}
+
+.linha-tempo li {
+    padding: 10px 0;
+    border-bottom: 1px dashed #ddd;
+    display: flex;
+    align-items: flex-start;
+}
+
+.linha-tempo li:last-child {
+    border-bottom: none;
+}
+
+.ano {
+    font-weight: bold;
+    color: #e74c3c;
+    margin-right: 10px;
+    min-width: 50px;
+    background-color: #ffece8;
+    padding: 2px 6px;
+    border-radius: 4px;
+    text-align: center;
+}
+
+/* Editorial */
+.editorial {
+    background-color: white;
+    padding: 16px;
+    border-radius: 10px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+.editorial h2 {
+    color: #2c3e50;
+    margin-bottom: 14px;
+    text-align: center;
+    font-size: 19px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #3498db;
+}
+
+.editorial p {
+    margin-bottom: 14px;
+    text-align: justify;
+    font-size: 15px;
+}
+
+.editorial strong {
+    color: #2980b9;
+    font-weight: bold;
+}
+
+nav li:hover {
+    background-color: #2980b9;
+    cursor: pointer;
+}
+
+.banner-montesquieu img:hover {
+    opacity: 0.9;
+    cursor: pointer;
+}
+
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #3498db;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #2980b9;
+}
