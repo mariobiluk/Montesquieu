@@ -147,6 +147,23 @@ nav {
     font-style: italic;
 }
 
+/* CSS */
+.video-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 15px auto;
+    width: 100%;
+    max-width: 390px; /* largura máxima da tela de celular */
+  }
+  
+  .video-container iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9; /* mantém proporção do vídeo */
+    border-radius: 8px; /* cantos arredondados (opcional) */
+  }
+  
+
 /* Texto geral */
 .conteudo-espirito-leis p {
     margin-bottom: 14px;

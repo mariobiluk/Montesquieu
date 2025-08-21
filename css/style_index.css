@@ -154,6 +154,22 @@ nav {
     text-align: center;
 }
 
+.video-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px auto;
+    max-width: 100%;
+  }
+  
+  .video-container iframe {
+    width: 100%;
+    max-width: 360px; /* ajuste para telas pequenas (390px de largura total) */
+    height: 202px; /* mantém proporção 16:9 */
+    border-radius: 12px; /* bordas arredondadas para estética */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2); /* sombra suave */
+  }
+  
 /* Editorial */
 .editorial {
     background-color: white;
