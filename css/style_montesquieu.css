@@ -141,7 +141,6 @@ nav {
     font-weight: 500;
 }
 
-/* Mapas */
 .mapas h3 {
     font-size: 16px;
     color: #2c3e50;
@@ -176,7 +175,6 @@ nav {
     border: 1px solid #ccc;
 }
 
-/* Imagens */
 .imagem-parlamento, .imagem-cartas, 
 .imagem-academia, .imagem-espirito-leis, 
 .imagem-morte {
