@@ -1,11 +1,9 @@
-/* Reset básico */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* Configurações gerais para 390x844 */
 body {
     font-family: 'Arial', sans-serif;
     line-height: 1.6;
@@ -18,7 +16,6 @@ body {
     overflow-x: hidden;
 }
 
-/* Cabeçalho */
 header {
     background: linear-gradient(to right, #2c3e50, #4a6580);
     color: white;
@@ -35,7 +32,6 @@ header h1 {
     text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
 }
 
-/* Menu hambúrguer */
 #menu-toggle { display: none; }
 
 .menu-icon {
@@ -105,7 +101,6 @@ header h1 {
     transform: rotate(-45deg) translate(6px, -6px);
 }
 
-/* Conteúdo principal */
 .conteudo-entrevista {
     background-color: white;
     padding: 16px;
@@ -131,7 +126,6 @@ header h1 {
     border-left: 4px solid #3498db;
 }
 
-/* Imagem destaque */
 .imagem-destaque {
     text-align: center;
     margin: 16px 0;
@@ -153,7 +147,6 @@ header h1 {
     font-style: italic;
 }
 
-/* Introdução */
 .introducao {
     background-color: #f8f9fa;
     padding: 14px;
@@ -179,7 +172,6 @@ header h1 {
   }
   
 
-/* Container da entrevista */
 .entrevista-container {
     display: flex;
     flex-direction: column;
@@ -187,7 +179,6 @@ header h1 {
     margin: 20px 0;
 }
 
-/* Perguntas e respostas */
 .pergunta, .resposta, .resposta-destaque {
     display: flex;
     gap: 12px;
@@ -256,7 +247,6 @@ header h1 {
     margin: 20px 0;
 }
 
-/* Reflexão final */
 .reflexao-final {
     background-color: #f8f9fa;
     padding: 16px;
@@ -276,7 +266,6 @@ header h1 {
     text-align: justify;
 }
 
-/* Efeitos de hover */
 .pergunta:hover .texto, .resposta:hover .texto {
     transform: translateX(5px);
     transition: all 0.3s ease;
@@ -288,7 +277,6 @@ header h1 {
     transition: all 0.3s ease;
 }
 
-/* Barra de rolagem personalizada */
 ::-webkit-scrollbar {
     width: 6px;
 }
@@ -300,15 +288,4 @@ header h1 {
 
 ::-webkit-scrollbar-thumb:hover {
     background: #2980b9;
-}
-
-/* Responsividade adicional */
-@media (max-width: 390px) {
-    .pergunta, .resposta, .resposta-destaque {
-        flex-direction: column;
-    }
-    
-    .pergunta .avatar, .resposta .avatar, .resposta-destaque .avatar {
-        align-self: flex-start;
-    }
 }

@@ -1,11 +1,9 @@
-/* Reset básico */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* Configurações gerais para 390x844 */
 body {
     font-family: 'Arial', sans-serif;
     line-height: 1.6;
@@ -18,7 +16,6 @@ body {
     overflow-x: hidden;
 }
 
-/* Cabeçalho */
 header {
     background: linear-gradient(to right, #2c3e50, #4a6580);
     color: white;
@@ -41,10 +38,8 @@ nav {
     padding: 10px;
   }
   
-  /* Esconde o checkbox */
   #menu-toggle { display: none; }
   
-  /* Ícone hambúrguer */
   .menu-icon {
     display: block;
     width: 30px;
@@ -61,7 +56,6 @@ nav {
     transition: 0.4s;
   }
   
-  /* Painel do menu (contêiner) */
   .menu-panel {
     display: none;
     flex-direction: column;
@@ -69,7 +63,6 @@ nav {
     margin-top: 10px;
   }
   
-  /* Lista */
   .menu-list {
     list-style: none;
     margin: 0;
@@ -84,12 +77,10 @@ nav {
   }
   .menu-list a:hover { background: #555; }
   
-  /* Toggle: mostra painel quando marcado */
   #menu-toggle:checked ~ .menu-panel {
     display: flex;
   }
   
-  /* Animação do ícone virando X */
   #menu-toggle:checked + label .line1 {
     transform: rotate(45deg) translate(5px, 5px);
   }
@@ -99,7 +90,6 @@ nav {
   }
   
 
-/* Conteúdo principal */
 .conteudo-cartas-persas {
     background-color: white;
     padding: 16px;
@@ -147,7 +137,6 @@ nav {
     font-style: italic;
 }
 
-/* Texto geral */
 .conteudo-cartas-persas p {
     margin-bottom: 14px;
     text-align: justify;
@@ -160,7 +149,6 @@ nav {
     font-weight: bold;
 }
 
-/* Container de críticas */
 .container-criticas {
     display: flex;
     flex-direction: column;
@@ -187,7 +175,6 @@ nav {
     font-size: 14px;
 }
 
-/* Lista de personagens */
 .lista-personagens {
     list-style: none;
     margin: 16px 0;
@@ -205,7 +192,6 @@ nav {
     color: #2c3e50;
 }
 
-/* Impactos */
 .impactos {
     display: flex;
     flex-direction: column;
@@ -231,7 +217,6 @@ nav {
     font-size: 14px;
 }
 
-/* Citação */
 .citacao {
     background-color: #f9f9f9;
     padding: 16px;
@@ -255,7 +240,6 @@ nav {
     font-size: 14px;
 }
 
-/* Legados */
 .legados {
     display: flex;
     flex-direction: column;
@@ -281,7 +265,6 @@ nav {
     font-size: 14px;
 }
 
-/* Efeitos de hover para elementos interativos */
 nav li:hover {
     background-color: #2980b9;
     cursor: pointer;
@@ -293,7 +276,6 @@ nav li:hover {
     transition: all 0.3s ease;
 }
 
-/* Barra de rolagem personalizada */
 ::-webkit-scrollbar {
     width: 6px;
 }

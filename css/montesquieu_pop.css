@@ -1,11 +1,9 @@
-/* Reset básico */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* Configurações gerais para 390x844 */
 body {
     font-family: 'Arial', sans-serif;
     line-height: 1.6;
@@ -18,7 +16,6 @@ body {
     overflow-x: hidden;
 }
 
-/* Cabeçalho */
 header {
     background: linear-gradient(to right, #2c3e50, #4a6580);
     color: white;
@@ -35,7 +32,6 @@ header h1 {
     text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
 }
 
-/* Menu hambúrguer */
 #menu-toggle { display: none; }
 
 .menu-icon {
@@ -105,7 +101,6 @@ header h1 {
     transform: rotate(-45deg) translate(6px, -6px);
 }
 
-/* Conteúdo principal */
 .conteudo-pop {
     background-color: white;
     padding: 16px;
@@ -131,7 +126,6 @@ header h1 {
     border-left: 4px solid #9b59b6;
 }
 
-/* Imagem destaque */
 .imagem-destaque {
     text-align: center;
     margin: 16px 0;
@@ -153,7 +147,6 @@ header h1 {
     font-style: italic;
 }
 
-/* MODELO DE IMAGEM PARA ITENS - COPIAR ESTE ESTILO */
 .item-imagem {
     text-align: center;
     margin: 12px 0;
@@ -174,9 +167,7 @@ header h1 {
     margin-top: 4px;
     font-style: italic;
 }
-/* FIM DO MODELO */
 
-/* Texto geral */
 .conteudo-pop p {
     margin-bottom: 14px;
     text-align: justify;
@@ -188,8 +179,6 @@ header h1 {
     color: #2980b9;
     font-weight: bold;
 }
-
-/* Container de categorias */
 .container-categorias {
     display: flex;
     flex-direction: column;
@@ -216,7 +205,6 @@ header h1 {
     font-size: 14px;
 }
 
-/* Citações */
 .citacoes {
     display: flex;
     flex-direction: column;
@@ -246,7 +234,6 @@ header h1 {
     font-size: 13px;
 }
 
-/* Consequências */
 .consequencias {
     display: flex;
     flex-direction: column;
@@ -272,7 +259,6 @@ header h1 {
     font-size: 14px;
 }
 
-/* Obras */
 .obras {
     display: flex;
     flex-direction: column;
@@ -298,7 +284,6 @@ header h1 {
     font-size: 14px;
 }
 
-/* Citação de destaque */
 .citacao-destaque {
     background-color: #8e44ad;
     color: white;
@@ -319,7 +304,6 @@ header h1 {
     opacity: 0.9;
 }
 
-/* Legado */
 .legado {
     display: flex;
     flex-direction: column;
@@ -345,7 +329,6 @@ header h1 {
     font-size: 14px;
 }
 
-/* Conclusão */
 .conclusao {
     background-color: #f8f9fa;
     padding: 14px;
@@ -355,7 +338,6 @@ header h1 {
     margin-top: 20px;
 }
 
-/* Efeitos de hover */
 .categoria:hover, .consequencia:hover, 
 .obra:hover, .item-legado:hover {
     transform: translateY(-2px);
@@ -368,7 +350,6 @@ header h1 {
     transition: all 0.3s ease;
 }
 
-/* Barra de rolagem personalizada */
 ::-webkit-scrollbar {
     width: 6px;
 }
